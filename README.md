@@ -1,4 +1,6 @@
-# Starsbuck POS
+<p align="center"><img src="banner.svg" alt="Starsbuck POS, a desktop point-of-sale system for a coffee shop built with Java Swing and MySQL" width="100%"></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Java-17-386EA6?style=flat-square&logo=openjdk&logoColor=ffffff&labelColor=3a3f47" alt="Java 17"> <img src="https://img.shields.io/badge/UI-Swing-386EA6?style=flat-square&logoColor=ffffff&labelColor=3a3f47" alt="UI Swing"> <img src="https://img.shields.io/badge/Database-MySQL_8-386EA6?style=flat-square&logo=mysql&logoColor=ffffff&labelColor=3a3f47" alt="Database MySQL 8"> <img src="https://img.shields.io/badge/Build-Maven-386EA6?style=flat-square&logo=apachemaven&logoColor=ffffff&labelColor=3a3f47" alt="Build Maven"> <img src="https://img.shields.io/badge/Course-SE102-386EA6?style=flat-square&logoColor=ffffff&labelColor=3a3f47" alt="Course SE102"></p>
 
 A desktop point-of-sale system for a coffee shop, built with Java Swing and MySQL.
 
